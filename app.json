@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Couple Ping",
+    "slug": "couple-ping",
+    "scheme": "coupleping",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.xeniali614.coupleping"
+    },
+    "android": {
+      "package": "com.xeniali614.coupleping",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "pings",
+          "color": "#C65D73"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Couple Ping to access photos so you can share them privately with your partner.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Couple Ping",
+      "shortName": "Ping",
+      "themeColor": "#C65D73",
+      "backgroundColor": "#FFFCFA",
+      "display": "standalone",
+      "startUrl": "./",
+      "scope": "./",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/Widget"
+    }
+  }
+}
